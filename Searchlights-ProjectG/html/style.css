@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+}
+
+#statusImage {
+    position: absolute;
+    bottom: -200px; 
+    right: 40px;
+    width: 260px;
+
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+
+#statusImage.show {
+    bottom: 40px;
+    opacity: 1;
+}
+
+
+#statusImage.on {
+    filter: drop-shadow(0 0 15px #ffffff)
+            drop-shadow(0 0 30px #ffffff);
+}
+
+#statusImage.off {
+    filter: drop-shadow(0 0 15px #ffffff)
+            drop-shadow(0 0 30px #ffffff);
+}
